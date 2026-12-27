@@ -1,88 +1,100 @@
 # Hi there! 👋 I'm Sahana Vandana
 
-**Senior Frontend Engineer** | React • TypeScript • AI-Assisted Development  
-Building fast, accessible UIs and exploring LLM-powered products (RAG • Agents)
+**AI/ML Engineer** | GenAI • RAG • Python • AWS  
+Building production GenAI systems, with a full-stack background in React and TypeScript
 
 ---
 
 ## 🚀 About Me
 
-I'm a frontend engineer with **6 years of software development experience**, including 4+ years building and scaling **React.js + TypeScript** applications for enterprise platforms (T-Mobile) and fast-growing startups.
+I'm a software engineer with **6+ years of experience** across frontend, cloud and GenAI engineering. I currently work as an **Associate AI/ML Engineer at Hippo Cloud Technologies**, building a private, on-premise legal research platform.
+
+I started in frontend, shipping React and TypeScript applications to **100k+ users**, then moved into AWS, Python and AI. Along the way I completed a **Master's in Data Science (With Distinction)** at Middlesex University London and earned two AWS certifications.
 
 What I've delivered:
-- ⚡ Improved **Core Web Vitals (LCP) by 25%** for **100k+ active users**
-- 🏗️ Took a product from **zero to 10k+ active users** in 12 months as technical owner
-- ♿ Achieved **100% WCAG 2.1 compliance** on an internal portal built from scratch
-- 🧩 Built **50+ reusable, strictly typed UI components** with a Redux state layer
-
-In 2025 I went back to university and completed an **MSc in Data Science (With Distinction)**. I did it to keep learning, not to switch careers. Now I bring AI into how I build software, both in the products I make and in my daily workflow with **GitHub Copilot, Claude and ChatGPT**.
+- ⚖️ Built a legal AI platform over **123K+ Indian court judgments** and **144K+ citation links**, running on local LLMs so confidential data never leaves the premises
+- ⚡ Cut retrieval time by **~25%** with batched, concurrent, resumable embedding ingestion
+- 📡 Built a real-time telemetry dashboard for **100–150 streaming endpoints**, cutting incident detection from hours to minutes (client: T-Mobile)
+- 🏗️ Owned the frontend of a product that grew from **zero to 10k+ active users** in 12 months
+- ♿ Improved **Core Web Vitals (LCP) by 25%** and delivered an internal portal with **100% WCAG 2.1 compliance**
 
 ---
 
 ## 💻 Tech Stack
 
-**Frontend:**
+**GenAI & Retrieval:**
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black)
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-FF6B6B?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-1F2937?style=flat-square)
+![Hybrid Search](https://img.shields.io/badge/Hybrid_Search-BM25_+_Semantic-0F766E?style=flat-square)
+![Re-ranking](https://img.shields.io/badge/Cross--Encoder_Re--ranking-7C3AED?style=flat-square)
+![BGE-M3](https://img.shields.io/badge/BGE--M3-2563EB?style=flat-square)
+![Sentence-BERT](https://img.shields.io/badge/Sentence--BERT-B45309?style=flat-square)
+![HNSW](https://img.shields.io/badge/HNSW-475569?style=flat-square)
+![RAGAs](https://img.shields.io/badge/RAGAs-BE185D?style=flat-square)
 
-**Testing & Quality:**
-
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
-![Testing Library](https://img.shields.io/badge/React_Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white)
-![WCAG](https://img.shields.io/badge/WCAG_2.1-005A9C?style=flat-square)
-
-**AI & Data:**
+**Languages & Frameworks:**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-00A4EF?style=flat-square&logo=openai&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG%20Pipelines-FF6B6B?style=flat-square)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-1F2937?style=flat-square)
-![Pinecone](https://img.shields.io/badge/Pinecone-00C7FD?style=flat-square)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-**AI Dev Tools:**
-
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=flat-square&logo=openai&logoColor=white)
-
-**Backend & Tools:**
-
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+
+**Cloud & Tools:**
+
+![AWS](https://img.shields.io/badge/AWS-S3_•_EC2_•_Lambda_•_IAM_•_Bedrock-232F3E?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
 
 ---
 
-## 🌟 Featured Project
+## 🌟 Featured Projects
 
-### 🔎 Emotional Podcast RAG System
+### 🔎 [Emotional Podcast RAG System](https://github.com/sahana-vandana-sv/emotional-podcast-rag)
 
-An end-to-end AI system that finds podcast moments by emotion and theme using semantic search.
+A RAG pipeline that finds podcast moments by emotion and theme.
 
-- Token-based chunking with timestamp mapping
-- Embeddings + vector search (ChromaDB)
-- Retrieval evaluation
-- Modular pipeline design, served through FastAPI
+- Hybrid search combining BM25 and vector embeddings
+- **45+ long-form episodes** split into **1,200+ vector-indexed chunks**
+- Asynchronous FastAPI and ChromaDB backend, with a conversational Streamlit interface
+- Retrieval precision scored and tuned with RAGAs
 
-**Tech:** Python, ChromaDB, FastAPI, LLMs
+**Tech:** Python, FastAPI, ChromaDB, Streamlit, RAGAs
+
+### 🎬 IMDb City Portrayal Analysis (MSc Dissertation)
+
+An NLP pipeline that studies how cities are represented in film.
+
+- Analysed **115,000+ films** from IMDb, TMDb and the CMU Movie Corpus
+- Used Sentence-BERT embeddings and cosine similarity to find patterns across **20,000 geographic points**
+- Validated findings with statistical significance testing
+
+**Tech:** Python, Sentence-BERT, NLP, Pandas
+
+---
+
+## 🏅 Certifications & Education
+
+- **AWS Certified AI Practitioner**
+- **AWS Certified Cloud Practitioner**
+- **Master's in Data Science (With Distinction)**, Middlesex University London
+- **BTech in Electronics and Communication Engineering**, Andhra University
 
 ---
 
 ## 🎯 Currently
 
-- 🔨 Evaluating RAG quality with **RAGAs**
-- 🤖 Exploring **agentic workflows**
-- 🎨 Building better **frontend experiences for AI products** (React + LLM APIs)
+- ⚖️ Building **citation-grounded answers** for legal research, where the LLM can cite only retrieved sources
+- 🔀 Working with **hybrid retrieval and cross-encoder re-ranking**
+- 🧪 Benchmarking **AWS Bedrock models against local LLMs**
 
 ---
 
@@ -91,4 +103,4 @@ An end-to-end AI system that finds podcast moments by emotion and theme using se
 - 💼 [LinkedIn](https://www.linkedin.com/in/sahana-vandana/)
 - 📧 sahana.vandana.sv@gmail.com
 
-⭐ I'm open to frontend and AI-product engineering roles, and always happy to talk about React, performance or RAG systems!
+⭐ I'm open to AI/ML and GenAI engineering roles, and always happy to talk about RAG, retrieval or building AI products end to end!
