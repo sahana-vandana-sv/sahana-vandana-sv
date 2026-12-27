@@ -7,7 +7,7 @@ Building production GenAI systems, with a full-stack background in React and Typ
 
 ## 🚀 About Me
 
-I'm a software engineer with **6+ years of experience** across frontend, cloud and GenAI engineering. I currently work as an **Associate AI/ML Engineer at Hippo Cloud Technologies**, building a private, on-premise legal research platform.
+I'm a software engineer with **6+ years of experience** across frontend, cloud and GenAI engineering.
 
 I started in frontend, shipping React and TypeScript applications to **100k+ users**, then moved into AWS, Python and AI. Along the way I completed a **Master's in Data Science (With Distinction)** at Middlesex University London and earned two AWS certifications.
 
