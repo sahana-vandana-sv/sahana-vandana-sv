@@ -1,13 +1,13 @@
 # Hi there! 👋 I'm Sahana Vandana
 
 **AI/ML Engineer** | GenAI • RAG • Python • AWS  
-Building production GenAI systems, with a full-stack background in React and TypeScript
+Building production GenAI systems, with a full-stack background in React and Python
 
 ---
 
 ## 🚀 About Me
 
-I'm a software engineer with **6+ years of experience** across frontend, cloud and GenAI engineering.
+I'm a software engineer with **6+ years of experience** across frontend, backend cloud and GenAI engineering.
 
 I started in frontend, shipping React and TypeScript applications to **100k+ users**, then moved into AWS, Python and AI. Along the way I completed a **Master's in Data Science (With Distinction)** at Middlesex University London and earned two AWS certifications.
 
